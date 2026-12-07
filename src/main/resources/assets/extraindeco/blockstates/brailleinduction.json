@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "extraindeco:block/brailleinduction"
+    },
+    "facing=east": {
+      "model": "extraindeco:block/brailleinduction",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "extraindeco:block/brailleinduction",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "extraindeco:block/brailleinduction",
+      "y": 270
+    }
+  }
+}

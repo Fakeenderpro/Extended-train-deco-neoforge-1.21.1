@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.kconlac.extraindeco.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [],
+  "server": [],
+  "mixins": [
+    "BlockCollisionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

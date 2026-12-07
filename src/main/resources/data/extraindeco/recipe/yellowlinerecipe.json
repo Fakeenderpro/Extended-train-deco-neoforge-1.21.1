@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "result": {
+    "id": "extraindeco:yellowline",
+    "count": 16
+  }
+}

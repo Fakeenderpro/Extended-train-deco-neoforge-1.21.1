@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "extraindeco:block/xmprblue",
+    "up": "minecraft:block/white_concrete",
+    "north": "extraindeco:block/xmpr1",
+    "east": "extraindeco:block/xmpr1",
+    "south": "extraindeco:block/xmpr1",
+    "west": "extraindeco:block/xmpr1",
+    "particle": "extraindeco:block/xmprblue"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "extraindeco:custom/yellow_linefix",
+  "textures": {
+    "all": "extraindeco:block/yellow_platform_line",
+    "particle": "extraindeco:block/yellow_platform_line",
+    "0": "extraindeco:block/yellow_platform_line"
+  },
+  "render_type": "translucent"
+}
